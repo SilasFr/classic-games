@@ -10,8 +10,7 @@ export default function Container({children}){
 }
 
 const CentralizedContainer = styled.div`
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin: auto;
-`
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+`;
